@@ -14,7 +14,7 @@
 
 ## یا از ترمینال، فایل DNS را به صورت دستی ویرایش کن:
 
-sudo nano /etc/resolv.conf
+sudo nano /etc/resolv.conf br
 
 nameserver 1.1.1.1
 nameserver 8.8.8.8
